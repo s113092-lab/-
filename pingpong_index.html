@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <title>3D 乒乓球</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+    <link rel="stylesheet" href="pingpong_style.css">
+</head>
+<body>
+    <div id="menu">
+        <h1>3D 乒乓球</h1>
+        <p>選擇難度:</p>
+        <button id="easyBtn">簡單</button>
+        <button id="mediumBtn">中等</button>
+        <button id="hardBtn">困難</button>
+    </div>
+
+    <div id="scoreboard">玩家: 0 | 電腦: 0</div>
+    <div id="container"></div>
+
+    <!-- Import Three.js -->
+    <script src="https://unpkg.com/three@0.150.1/build/three.min.js"></script>
+
+    <!-- Game Logic -->
+    <script src="pingpong_game.js"></script>
+</body>
+</html>
